@@ -13,7 +13,7 @@ from pyrogram.types import (
 
 API_ID    = 13462172
 API_HASH  = "61e3e4a3c4d1a6dd220d8771487ba691"
-BOT_TOKEN = "8800826100:AAEoY-x3AOjul5IJIrYLzRYcJokm3xQCZwI"
+BOT_TOKEN = "8549782429:AAE32yAzcwrALLza_yfE0D4PVVkF9kl_5Wc"
 
 SETTINGS_FILE = "settings.json"
 
